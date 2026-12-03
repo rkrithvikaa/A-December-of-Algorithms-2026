@@ -1,0 +1,11 @@
+n = int(input())
+points = []
+for i in range(n):
+    points.append(int(input()))
+target = int(input())
+count = 0
+for i in range(n):
+    for j in range(i + 2, n):
+        if points[i] + points[j] == target:
+            count += 1
+print(count)
